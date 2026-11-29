@@ -16,7 +16,7 @@ O script trata os microdados de investidores do Tesouro Direto e calcula os indi
 Os dois arquivos abaixo não estão no repositório por causa do tamanho ou por serem de terceiros. Baixe-os e salve-os na pasta `dados/` com os nomes indicados.
 
 - `investidorestesourodireto.gz`: Tesouro Transparente, conjunto "Investidores do Tesouro Direto": https://www.tesourotransparente.gov.br/ckan/dataset/investidores-do-tesouro-direto. A análise usou a base na posição de 31/03/2026, obtida em 11/10/2026. Como a base é atualizada mensalmente e cada versão substitui a anterior, uma versão mais recente produzirá números diferentes.
-- `projecoes_2024_tab1_idade_simples.xlsx`: IBGE, Projeções da População, revisão 2024, tabela "População por sexo e idade simples": https://www.ibge.gov.br/estatisticas/sociais/populacao/9109-projecao-da-opulacao
+- `projecoes_2024_tab1_idade_simples.xlsx`: IBGE, Projeções da População, revisão 2024, tabela "População por sexo e idade simples": (https://www.ibge.gov.br/estatisticas/sociais/populacao/9109-projecao-da-populacao.html)
 
 Fonte dos arquivos de balanço: Secretaria do Tesouro Nacional, Balanço do Tesouro Direto: https://www.tesourotransparente.gov.br/publicacoes/balanco-do-tesouro-direto-btd
 
