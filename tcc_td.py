@@ -15,7 +15,7 @@ except AttributeError:
     pass
 
 # =============================================================================
-# CONFIGURAÇÃO (preencha)
+# CONFIGURAÇÃO
 # =============================================================================
 DATA_EXTRACAO = "2026-03-31"      # posição da base: última data de adesão registrada no arquivo baixado
 ATIVOS_BALANCO_REF = 3_418_225    # ativos no balanço de mar/2026 (Anexo 3.1 do balanço de ago/2026)
