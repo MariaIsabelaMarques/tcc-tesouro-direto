@@ -8,6 +8,7 @@ O script trata os microdados de investidores do Tesouro Direto e calcula os indi
 ## Conteúdo do repositório
 
 - `tcc_td.py`: script da análise.
+- `tcc_extra.py`: script complementar com os cálculos adicionados na revisão final: as dez profissões mais frequentes sem a categoria "Outros", o Gini e o HHI dos ingressantes com e sem "Outros", a profissão declarada pelos menores de 18 anos, o índice de representatividade e o perfil dos ingressantes de Tocantins, e o Gini e o HHI da população adulta por faixa etária.
 - `dados/balanco_serie.csv`: investidores cadastrados e ativos em dezembro de cada ano, extraídos do Anexo 3.1 do Balanço do Tesouro Direto de dezembro de 2025.
 - `dados/balanco_perfil.csv`: participação de mulheres e de cada região na base de cadastrados, em dezembro de cada ano a partir de 2009, extraída do mesmo anexo.
 
