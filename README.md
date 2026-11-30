@@ -27,6 +27,7 @@ Depois de baixar os dois arquivos de dados, a pasta do projeto deve ficar assim 
 
 ```
 tcc_td.py
+tcc_extra.py
 dados/
     investidorestesourodireto.gz             *
     projecoes_2024_tab1_idade_simples.xlsx   *
@@ -42,7 +43,7 @@ Testado com Python 3.13.14,  DuckDB 1.5.6 e pandas 3.0.6. Instale as bibliotecas
 pip install duckdb pandas pyarrow matplotlib openpyxl
 ```
 
-O script roda em duas etapas, nesta ordem:
+O script principal roda em duas etapas, nesta ordem, e o complementar roda depois delas:
 
 ```
 python tcc_td.py parte1
