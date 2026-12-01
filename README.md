@@ -15,7 +15,7 @@ O script trata os microdados de investidores do Tesouro Direto e calcula os indi
 
 ## Dados de entrada não incluídos
 
-Os dois arquivos abaixo não estão no repositório por causa do tamanho ou por serem de terceiros. Baixe-os e salve-os na pasta `dados/` com os nomes indicados.
+O arquivo abaixo não está no repositório por causa do tamanho. Baixe-o e salve-o na pasta `dados/` com o nome indicado.
 
 - `investidorestesourodireto.gz`: Tesouro Transparente, conjunto "Investidores do Tesouro Direto": https://www.tesourotransparente.gov.br/ckan/dataset/investidores-do-tesouro-direto. A análise usou a base na posição de 31/03/2026, obtida em 11/10/2026. Como a base é atualizada mensalmente e cada versão substitui a anterior, uma versão mais recente produzirá números diferentes.
 
@@ -24,10 +24,13 @@ Fonte dos arquivos de balanço: Secretaria do Tesouro Nacional, Balanço do Teso
 ## Estrutura de pastas
 
 Depois de baixar o arquivo de microdados, a pasta do projeto deve ficar assim (o item marcado com * não está no repositório):
+
+```
 tcc_td.py
 tcc_extra.py
 dados/
-    investidorestesourodireto.gz*
+    investidorestesourodireto.gz             *
+    projecoes_2024_tab1_idade_simples.xlsx
     balanco_serie.csv
     balanco_perfil.csv
 ```
