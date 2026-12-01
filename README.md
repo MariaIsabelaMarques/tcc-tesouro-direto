@@ -48,10 +48,12 @@ O script principal roda em duas etapas, nesta ordem, e o complementar roda depoi
 ```
 python tcc_td.py parte1
 python tcc_td.py parte2
+python tcc_extra.py
 ```
 
 - **Parte 1** (alguns minutos): lê a base completa de investidores, padroniza os campos, aplica os filtros, consolida os registros por investidor e confronta os resultados com os balanços do Tesouro Direto. Grava uma base de trabalho local (`td.duckdb`, na pasta `tcc_td_local` do usuário) e o log `resultados/parte1_log.txt`.
 - **Parte 2** (segundos): usa a base gerada na parte 1 para calcular os indicadores de amplitude, distribuição e profundidade e gerar as tabelas (`resultados/*.csv`), os gráficos (`graficos/*.png`) e o resumo dos indicadores (`resultados/resumo.txt`).
+- - **Script complementar** (segundos): lê a base gerada na parte 1 e os resultados da parte 2, sem alterá-los, e grava os cálculos complementares em `resultados/extra_revisao.txt`.
 
 ## Observações
 
