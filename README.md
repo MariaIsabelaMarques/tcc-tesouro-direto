@@ -63,4 +63,4 @@ python tcc_extra.py
 
 ## Como citar
 
-PEREIRA, Maria Isabela Marques. tcc-tesouro-direto: código em Python para tratamento dos microdados de investidores do Tesouro Direto e cálculo dos indicadores de democratização do acesso. [S. l.]: GitHub, 2026. Disponível em: https://github.com/MariaIsabelaMarques/tcc-tesouro-direto. Acesso em: 29 nov. 2026.
+PEREIRA, Maria Isabela Marques. tcc-tesouro-direto: código em Python para tratamento dos microdados de investidores do Tesouro Direto e cálculo dos indicadores de democratização do acesso. [S. l.]: GitHub, 2026. Disponível em: https://github.com/MariaIsabelaMarques/tcc-tesouro-direto. Acesso em: 30 nov. 2026.
