@@ -1,5 +1,5 @@
 """
-Cálculos complementares para a revisão final do TCC (itens 15, 16 e 21 da lista de revisão).
+Cálculos complementares para a revisão final do TCC.
 
 Como usar:
     1. Salve este arquivo na mesma pasta do tcc_td.py.
