@@ -20,7 +20,7 @@ import tcc_td as td
 
 CAT_OUTROS = "OUTROS"        # rótulo normalizado da categoria residual de profissão
 CAT_ESTUDANTE = "ESTUDANTE"  # rótulo normalizado de estudante
-UF_ALVO = "TO"               # unidade da federação conferida no item 16
+UF_ALVO = "TO"               # unidade da federação destacada no Gráfico 8 (b)
 
 br, pct, gini, hhi = td.br, td.pct, td.gini, td.hhi
 
@@ -83,9 +83,9 @@ def main():
     e_pr = f_pr.cumsum()
     log(f"\nCategorias de profissão: {len(cats)} (a parte 2 deve ter registrado o mesmo número)")
 
-    # Item 15, ponto 3: dez profissões mais frequentes sem a categoria Outros
+    # Dez profissões mais frequentes sem a categoria Outros
     log("\n" + "=" * 70)
-    log("ITEM 15, PONTO 3: dez profissões mais frequentes na base acumulada, sem 'Outros'")
+    log("PROFISSÕES: dez profissões mais frequentes na base acumulada, sem 'Outros'")
     log("=" * 70)
     log("Denominador A = base com profissão identificada (sem 'Outros').")
     log("Denominador B = base com profissão informada (com 'Outros'), para comparar com o Gráfico 6.")
@@ -98,9 +98,9 @@ def main():
             f"{pct(top.sum() / tot.sum())} (denominador B)")
         log("  " + "; ".join(f"{rot(k)} {pct(v / sem.sum())}" for k, v in top.items()))
 
-    # Item 15, ponto 4: Gini e HHI dos ingressantes com e sem Outros
+    # Gini e HHI dos ingressantes com e sem Outros
     log("\n" + "=" * 70)
-    log("ITEM 15, PONTO 4: ingressantes, Gini e HHI com e sem 'Outros'")
+    log("PROFISSÕES: ingressantes, Gini e HHI com e sem 'Outros'")
     log("=" * 70)
     tot_menor = df[df["menor"] >= 0].groupby(["ano", "menor"])["n"].sum().unstack().reindex(anos).fillna(0)
     log("ano | Gini com | Gini sem Outros | HHI com | HHI sem Outros | % Outros | % Estudante | % menores")
@@ -127,10 +127,10 @@ def main():
         log(f"{a}: {br(g.sum())} menores | " + "; ".join(f"{rot(k)} {pct(v / g.sum())}" for k, v in g.head(5).items()))
 
     # ------------------------------------------------------------------
-    # Item 16: unidade da federação destacada no Gráfico 8 (b)
+    # Unidade da federação destacada no Gráfico 8 (b)
     # ------------------------------------------------------------------
     log("\n" + "=" * 70)
-    log(f"ITEM 16: {UF_ALVO} no índice de representatividade dos ingressantes")
+    log(f"UNIDADE DA FEDERAÇÃO DESTACADA: {UF_ALVO} no índice de representatividade dos ingressantes")
     log("=" * 70)
     arq_pop = td.RES / "ibge_pop_long.csv"
     if not arq_pop.exists():
@@ -178,10 +178,10 @@ def main():
             log(f"{a}: " + " | ".join(f"{td.ROTULO_FAIXA[k]} {pct(v)}" for k, v in r.items()))
 
     # ------------------------------------------------------------------
-    # Item 21: HHI da população por faixa etária (referência da seção 3.6.3)
+    # HHI da população por faixa etária (referência da seção 3.6.3)
     # ------------------------------------------------------------------
     log("\n" + "=" * 70)
-    log("ITEM 21: Gini e HHI da população adulta por faixa etária")
+    log("POPULAÇÃO: Gini e HHI da população adulta por faixa etária")
     log("=" * 70)
     arq_id = td.RES / "t432_concentracao_idade.csv"
     if not arq_id.exists():
@@ -192,7 +192,7 @@ def main():
         for a in [td.ANO_INI, 2014, td.ANO_FIM]:
             log(f"{a} | {br(t.loc[a, 'gini_pop'], 3)} | {br(t.loc[a, 'hhi_pop'])} | {br(t.loc[a, 'hhi_fluxo'])}")
 
-    log("\nFim. Envie resultados/extra_revisao.txt.")
+    log("\nFim.")
 
 
 if __name__ == "__main__":
