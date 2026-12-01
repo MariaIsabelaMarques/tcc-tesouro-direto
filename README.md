@@ -21,10 +21,9 @@ Os dois arquivos abaixo não estão no repositório por causa do tamanho ou por 
 
 Fonte dos arquivos de balanço: Secretaria do Tesouro Nacional, Balanço do Tesouro Direto: https://www.tesourotransparente.gov.br/publicacoes/balanco-do-tesouro-direto-btd
 
-Depois de baixar os dois arquivos de dados, a pasta do projeto deve ficar assim (os itens marcados com * não estão no repositório):
-
 ## Estrutura de pastas
 
+Depois de baixar os dois arquivos de dados, a pasta do projeto deve ficar assim (os itens marcados com * não estão no repositório):
 ```
 tcc_td.py
 tcc_extra.py
@@ -37,7 +36,7 @@ dados/
 
 ## Como executar
 
-Testado com Python 3.13.14,  DuckDB 1.5.6 e pandas 3.0.6. Instale as bibliotecas:
+Testado com Python 3.13.14, DuckDB 1.5.6 e pandas 3.0.6. Instale as bibliotecas:
 
 ```
 pip install duckdb pandas pyarrow matplotlib openpyxl
